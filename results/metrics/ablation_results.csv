@@ -1,0 +1,6 @@
+experiment,architecture_expansion,dropout,data_augmentation,class_weights,validation_accuracy_pct,macro_precision_pct,macro_recall_pct,macro_f1_pct,best_epoch,final_val_loss,checkpoint,model_type
+Baseline CNN,No,No,No,No,56.34,53.67,51.7,52.11,,,baseline_best.pth,baseline
+Strategy 01: Architecture Improvement,Yes (256),No,No,No,56.11,55.13,52.19,53.31,,,improved_best.pth,improved
+Strategy 02: Dropout Regularization,No,Yes (0.5),No,No,56.57,56.47,51.72,53.14,,,dropout_best.pth,dropout
+Strategy 03: Data Augmentation,No,No,Yes,No,61.16,59.88,55.41,56.49,29.0,1.1,augmentation_best.pth,baseline
+Strategy 04: Class Imbalance Handling,No,No,No,Yes,,,,,,,class_weighted_best.pth,baseline
