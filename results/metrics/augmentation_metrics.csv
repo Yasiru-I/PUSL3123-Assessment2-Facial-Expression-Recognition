@@ -1,0 +1,2 @@
+strategy,best_validation_accuracy,macro_precision,macro_recall,macro_f1,best_epoch,trainable_parameters,final_train_accuracy,final_val_accuracy,final_val_loss
+Strategy_03_Data_Augmentation,61.16335771508186,59.88033912815468,55.411924062593776,56.49439956731447,29,683527,64.88439935559717,59.75269940787182,1.1044756991237932
