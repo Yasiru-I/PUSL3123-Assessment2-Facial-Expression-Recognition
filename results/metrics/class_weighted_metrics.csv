@@ -1,0 +1,2 @@
+strategy,best_validation_accuracy,macro_precision,macro_recall,macro_f1,best_epoch,trainable_parameters,final_train_accuracy,final_val_accuracy,final_val_loss
+Strategy_04_Class_Imbalance,53.62243120863811,49.692188191186276,51.59893125879124,50.38418812977117,9,683527,92.99865023729699,50.83594566353187,4.518107414743868
